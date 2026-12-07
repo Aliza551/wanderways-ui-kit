@@ -5,7 +5,9 @@ A reusable, modern UI kit for the WanderWays travel product. This kit provides a
 ## Features
 - **Design Tokens:** Centralised color, spacing, typography, and shadow variables in `tokens.css`.
 - **Tour Card Component:** A fully responsive, reusable tour card with hover states.
-- **Responsive Demo Page:** A grid layout displaying 6 sample tour records.
+- **Filterable Gallery:** A dynamic tour gallery using CSS Grid that filters instantly by destination and price via JavaScript.
+- **Booking Form:** A fully accessible form with live JavaScript validation for name, email, date, and guests.
+- **Responsive Demo Page:** A layout displaying the gallery and form that adapts to mobile and desktop.
 
 ## How to run locally
 1. Clone this repository to your local machine.
@@ -14,6 +16,8 @@ A reusable, modern UI kit for the WanderWays travel product. This kit provides a
 4. Open it in any web browser (or use the "Live Server" extension in VS Code) to view the demo page.
 
 ## Project Structure
-- `index.html` - The demo page rendering the tour cards.
-- `/css/tokens.css` - The design tokens (colors, spacing, typography).
-- `/css/tour-card.css` - The styles for the page layout and tour card component.# wanderways-ui-kit
+- `index.html` - The main demo page rendering the gallery and booking form.
+- `components/` - Reusable HTML snippets for the tour card, gallery, and form.
+- `js/` - JavaScript files handling data (`tours.js`), filtering (`filters.js`), and validation (`validation.js`).
+- `css/tokens.css` - The design tokens.
+- `css/` - Component-specific stylesheets (cards, gallery, form).

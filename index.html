@@ -5,14 +5,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Explore Beyond | Travel Tours</title>
+  <title>WanderWays | Explore the World</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/tour-card.css" />
+  <link rel="stylesheet" href="css/tour-gallery.css" />
+  <link rel="stylesheet" href="css/booking-form.css" />
 </head>
 
 <body>
@@ -25,130 +28,124 @@
     </p>
   </header>
 
-  <main class="tour-grid">
+  <main class="main-content">
 
-    <!-- Card 1 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800"
-          alt="Beautiful Kyoto streets"
-        />
-        <span class="tour-card__tag">POPULAR</span>
-      </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">CULTURE & HERITAGE</p>
-        <h3 class="tour-card__name">Kyoto in Bloom</h3>
-        <p class="tour-card__destination">📍 Kyoto, Japan</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$1,250 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
+    <section class="gallery-section" id="tours">
 
-    <!-- Card 2 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800"
-          alt="Santorini coastal view"
-        />
-        <span class="tour-card__tag">BEST SELLER</span>
+      <div class="section-heading">
+        <p class="eyebrow">FIND YOUR NEXT DESTINATION</p>
+        <h2>Explore Our Tours</h2>
+        <p>Choose your dream destination and find the perfect trip.</p>
       </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">BEACH ESCAPE</p>
-        <h3 class="tour-card__name">Santorini Escape</h3>
-        <p class="tour-card__destination">📍 Santorini, Greece</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$1,890 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
 
-    <!-- Card 3 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800"
-          alt="Colorful Italian coastal village"
-        />
-        <span class="tour-card__tag">NEW</span>
-      </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">SCENIC GETAWAY</p>
-        <h3 class="tour-card__name">Italian Riviera</h3>
-        <p class="tour-card__destination">📍 Cinque Terre, Italy</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$1,650 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
+      <!-- Destination Filters -->
+     <!-- Tour Filters -->
+<div class="filter-container">
 
-    <!-- Card 4 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800"
-          alt="Dubai skyline"
-        />
-      </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">CITY ADVENTURE</p>
-        <h3 class="tour-card__name">Dubai Discovery</h3>
-        <p class="tour-card__destination">📍 Dubai, UAE</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$980 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
+  <div class="filter-group">
+    <label for="destination-filter">Destination</label>
+    <select id="destination-filter" class="filter-select">
+      <option value="all">All Destinations</option>
+      <option value="Japan">Japan</option>
+      <option value="Greece">Greece</option>
+      <option value="Italy">Italy</option>
+      <option value="UAE">UAE</option>
+      <option value="Switzerland">Switzerland</option>
+      <option value="Indonesia">Indonesia</option>
+    </select>
+  </div>
 
-    <!-- Card 5 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
-          alt="Snowy mountain landscape"
-        />
-      </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">NATURE & ADVENTURE</p>
-        <h3 class="tour-card__name">Alpine Adventure</h3>
-        <p class="tour-card__destination">📍 Swiss Alps, Switzerland</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$2,100 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
+  <div class="filter-group">
+    <label for="price-filter">Price Range</label>
+    <select id="price-filter" class="filter-select">
+      <option value="all">All Prices</option>
+      <option value="budget">Under $1,000</option>
+      <option value="mid">$1,000–$1,500</option>
+      <option value="premium">Above $1,500</option>
+    </select>
+  </div>
 
-    <!-- Card 6 -->
-    <article class="tour-card">
-      <div class="tour-card__image">
-        <img
-          src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=800"
-          alt="Bali tropical beach"
-        />
-      </div>
-      <div class="tour-card__content">
-        <p class="tour-card__category">TROPICAL RETREAT</p>
-        <h3 class="tour-card__name">Bali Paradise</h3>
-        <p class="tour-card__destination">📍 Bali, Indonesia</p>
-        <div class="tour-card__footer">
-          <p class="tour-card__price">$1,450 <span>/ person</span></p>
-          <a href="#" class="tour-card__link">Explore →</a>
-        </div>
-      </div>
-    </article>
+</div>
+
+      <!-- Dynamic Tour Cards -->
+      <div class="tour-grid" id="tour-grid"></div>
+
+      <p class="results-count" id="results-count"></p>
+
+    </section>
+
+    <!-- Booking Form -->
+     <section class="booking-section" id="booking">
+
+ <div class="section-heading">
+  <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+  <h2>Ready to Explore?</h2>
+  <p>Choose your destination, share your travel details, and let us help plan your next unforgettable adventure.</p>
+</div>
+
+  <form id="booking-form" novalidate>
+
+    <div class="form-group">
+      <label for="full-name">Full Name</label>
+      <input type="text" id="full-name" name="fullName"
+        placeholder="Enter your full name">
+      <small class="error-message" id="name-error"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email"
+        placeholder="Enter your email">
+      <small class="error-message" id="email-error"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="booking-destination">Destination</label>
+      <select id="booking-destination" name="destination">
+        <option value="">Choose a destination</option>
+        <option value="Japan">Japan</option>
+        <option value="Greece">Greece</option>
+        <option value="Italy">Italy</option>
+        <option value="UAE">UAE</option>
+        <option value="Switzerland">Switzerland</option>
+        <option value="Indonesia">Indonesia</option>
+      </select>
+      <small class="error-message" id="destination-error"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="travel-date">Travel Date</label>
+      <input type="date" id="travel-date" name="travelDate">
+      <small class="error-message" id="date-error"></small>
+    </div>
+
+    <div class="form-group">
+      <label for="guests">Number of Guests</label>
+      <input type="number" id="guests" name="guests"
+        placeholder="e.g. 2" min="1" max="10">
+      <small class="error-message" id="guests-error"></small>
+    </div>
+
+    <button type="submit" class="booking-btn">
+      Submit Booking
+    </button>
+
+    <p id="success-message" aria-live="polite"></p>
+
+  </form>
+
+</section>
+
 
   </main>
 
   <footer class="page-footer">
     <p>Made for explorers. Designed for memories.</p>
   </footer>
+
+  <script src="js/tours.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/validation.js"></script>
 
 </body>
 </html>

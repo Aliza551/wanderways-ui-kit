@@ -16,6 +16,10 @@
   --color-border: #e9ece8;
   --color-white: #ffffff;
 
+  --color-error: #d64545;
+--color-bg-alt: #eaf1ed;
+--text-xs: 12px;
+
   /* Shadows */
   --shadow-card: 0 8px 30px rgba(30, 60, 50, 0.07);
   --shadow-hover: 0 16px 40px rgba(30, 60, 50, 0.14);
