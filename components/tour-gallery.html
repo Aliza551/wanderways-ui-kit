@@ -1,35 +1,33 @@
-
-
-
-    <section class="gallery-section" id="tours">
+<section class="gallery-section" id="tours">
   <div class="section-heading">
     <p class="eyebrow">FIND YOUR NEXT DESTINATION</p>
     <h2>Explore Our Tours</h2>
     <p>Choose your dream destination and find the perfect trip.</p>
   </div>
 
-  <!-- Destination Filters -->
-  <div class="filter-group">
-    <h3>Destination</h3>
-    <div class="filter-buttons" id="destination-filters">
-      <button class="filter-btn active" data-destination="all">All Destinations</button>
-      <button class="filter-btn" data-destination="Japan">Japan</button>
-      <button class="filter-btn" data-destination="Greece">Greece</button>
-      <button class="filter-btn" data-destination="Italy">Italy</button>
-      <button class="filter-btn" data-destination="UAE">UAE</button>
-      <button class="filter-btn" data-destination="Switzerland">Switzerland</button>
-      <button class="filter-btn" data-destination="Indonesia">Indonesia</button>
+  <!-- Tour Filters -->
+  <div class="filter-container">
+    <div class="filter-group">
+      <label for="destination-filter">Destination</label>
+      <select id="destination-filter" class="filter-select">
+        <option value="all">All Destinations</option>
+        <option value="Japan">Japan</option>
+        <option value="Greece">Greece</option>
+        <option value="Italy">Italy</option>
+        <option value="UAE">UAE</option>
+        <option value="Switzerland">Switzerland</option>
+        <option value="Indonesia">Indonesia</option>
+      </select>
     </div>
-  </div>
 
-  <!-- Price Filters -->
-  <div class="filter-group">
-    <h3>Price Range</h3>
-    <div class="filter-buttons" id="price-filters">
-      <button class="filter-btn active" data-price="all">All Prices</button>
-      <button class="filter-btn" data-price="budget">Under $1,000</button>
-      <button class="filter-btn" data-price="mid">$1,000–$1,500</button>
-      <button class="filter-btn" data-price="premium">Above $1,500</button>
+    <div class="filter-group">
+      <label for="price-filter">Price Range</label>
+      <select id="price-filter" class="filter-select">
+        <option value="all">All Prices</option>
+        <option value="budget">Under $1,000</option>
+        <option value="mid">$1,000–$1,500</option>
+        <option value="premium">Above $1,500</option>
+      </select>
     </div>
   </div>
 
@@ -38,4 +36,3 @@
 
   <p class="results-count" id="results-count"></p>
 </section>
-
