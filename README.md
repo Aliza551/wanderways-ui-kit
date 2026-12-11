@@ -1,23 +1,126 @@
 # WanderWays Travel UI Kit
 
-A reusable, modern UI kit for the WanderWays travel product. This kit provides a unified design language using CSS design tokens to ensure consistency across future pages.
+A modern, responsive and reusable UI component library for a travel website. WanderWays provides a consistent design system and reusable components built with HTML, CSS and JavaScript.
 
 ## Features
-- **Design Tokens:** Centralised color, spacing, typography, and shadow variables in `tokens.css`.
-- **Tour Card Component:** A fully responsive, reusable tour card with hover states.
-- **Filterable Gallery:** A dynamic tour gallery using CSS Grid that filters instantly by destination and price via JavaScript.
-- **Booking Form:** A fully accessible form with live JavaScript validation for name, email, date, and guests.
-- **Responsive Demo Page:** A layout displaying the gallery and form that adapts to mobile and desktop.
 
-## How to run locally
-1. Clone this repository to your local machine.
-2. Open the project folder in VS Code.
-3. Locate the `index.html` file.
-4. Open it in any web browser (or use the "Live Server" extension in VS Code) to view the demo page.
+- **Design Tokens:** Centralized colors, spacing, typography, shadows and border-radius variables.
+- **Tour Card:** Reusable travel card displaying destination, image, category and price with hover effects.
+- **Filterable Tour Gallery:** Responsive CSS Grid gallery with instant destination and price filtering.
+- **Booking Form:** Form with live JavaScript validation and user feedback.
+- **Documentation Page:** Dedicated component documentation with live examples and usage notes.
+- **Responsive Navigation:** Desktop sidebar and mobile hamburger navigation with active section highlighting.
+- **Responsive Design:** Layout adapts to desktop, tablet and mobile screens.
 
 ## Project Structure
-- `index.html` - The main demo page rendering the gallery and booking form.
-- `components/` - Reusable HTML snippets for the tour card, gallery, and form.
-- `js/` - JavaScript files handling data (`tours.js`), filtering (`filters.js`), and validation (`validation.js`).
-- `css/tokens.css` - The design tokens.
-- `css/` - Component-specific stylesheets (cards, gallery, form).
+
+```text
+wanderways-ui-kit/
+│
+├── index.html
+├── docs.html
+├── README.md
+├── TEST-CHECKLIST.md
+│
+├── components/
+│   ├── booking-form.html
+│   ├── tour-card.html
+│   └── tour-gallery.html
+│
+├── css/
+│   ├── tokens.css
+│   ├── tour-card.css
+│   ├── tour-gallery.css
+│   ├── booking-form.css
+│   └── docs.css
+│
+├── js/
+│   ├── tours.js
+│   ├── filters.js
+│   ├── validation.js
+│   └── docs.js
+│
+└── images/
+```
+
+## How to Run Locally
+
+1. Clone this repository to your computer.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` to view the main travel website.
+4. Open `docs.html` to explore the component documentation.
+5. Use the VS Code Live Server extension for the best local development experience.
+
+No additional build tools or frameworks are required.
+
+## Documentation
+
+The documentation page (`docs.html`) includes:
+
+- Design token previews and typography examples.
+- A live tour card example.
+- An interactive tour gallery with destination and price filters.
+- A booking form with live validation.
+- Usage notes for each component.
+- Sidebar navigation with active section tracking and a responsive mobile menu.
+
+## Testing Checklist
+
+The following checks were performed in the browser.
+
+### 1. Tour Gallery Filters
+
+- [x] All destinations and prices display all six tours.
+- [x] Destination filtering works correctly.
+- [x] Price range filtering works correctly.
+- [x] Combined filters return matching results.
+- [x] Empty results display a helpful message.
+- [x] Results count updates correctly.
+
+### 2. Booking Form Validation
+
+- [x] Empty form displays validation errors.
+- [x] Invalid and short names are rejected.
+- [x] Invalid email addresses are rejected.
+- [x] Missing destinations are rejected.
+- [x] Past travel dates are rejected.
+- [x] Invalid guest counts are rejected.
+- [x] Valid submission displays a success message.
+- [x] Form resets after successful submission.
+
+### 3. Keyboard Accessibility
+
+- [x] Sidebar links are accessible using Tab.
+- [x] Enter activates navigation links.
+- [x] Gallery dropdowns are keyboard-operable.
+- [x] Booking form fields are accessible using Tab.
+- [x] Focus indicators are visible.
+- [x] Form can be submitted using the keyboard.
+
+### 4. Responsive Testing
+
+- [x] Desktop layout tested.
+- [x] Tablet layout tested.
+- [x] Mobile layout tested.
+- [x] No horizontal overflow or overlapping content.
+- [x] Mobile navigation menu opens and closes correctly.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- CSS Grid
+- Google Fonts
+- Visual Studio Code
+- Git and GitHub
+
+## Live Demo
+
+**Main Website:** Add your deployed website URL here.
+
+**Component Documentation:** Add your deployed documentation URL here.
+
+## Author
+
+WanderWays Travel UI Kit — developed as part of the Ezitech internship tasks.
