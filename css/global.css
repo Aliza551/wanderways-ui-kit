@@ -1,0 +1,74 @@
+/* Global page styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+/* Hero Header */
+.page-header {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-dark),
+    var(--color-primary)
+  );
+  color: var(--color-white);
+  text-align: center;
+  padding: 85px 20px 95px;
+}
+
+.page-header .eyebrow {
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.page-header h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 6vw, 64px);
+  margin: 0 0 18px;
+  line-height: 1.15;
+}
+
+.header-description {
+  color: var(--color-text-light);
+  font-size: var(--text-md);
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Main content */
+.main-content {
+  width: 100%;
+  min-height: 60vh;
+}
+
+/* Footer */
+.page-footer {
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  text-align: center;
+  padding: 28px 20px;
+  font-size: var(--text-sm);
+}
+
+.page-footer p {
+  margin: 0;
+  letter-spacing: 0.3px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .page-header {
+    padding: 65px 18px 75px;
+  }
+}
