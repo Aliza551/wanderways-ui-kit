@@ -115,11 +115,10 @@ The following checks were performed in the browser.
 - Visual Studio Code
 - Git and GitHub
 
+
 ## Live Demo
-
-**Main Website:** Add your deployed website URL here.
-
-**Component Documentation:** Add your deployed documentation URL here.
+**Main Website:** https://Aliza551.github.io/wanderways-ui-kit/
+**Component Documentation:** https://Aliza551.github.io/wanderways-ui-kit/docs.html
 
 ## Author
 
